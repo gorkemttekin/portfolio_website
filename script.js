@@ -17,7 +17,7 @@ const de = {
   "about.tools": "Werkzeuge",
   "p1.meta": "Forschungsprojekt",
   "p1.text": "Rekonstruktion von Objektgeometrie durch die Kombination von Tastdaten des kamerabasierten Taktilsensors DIGIT mit visuellen Beobachtungen, mit NeMO für die 3D-Rekonstruktion.",
-  "p1.report": "Projektbericht ↗",
+  "p1.report": "Projektpaper ↗",
   "p2.meta": "Formula-Student-Team ELBFLORACE",
   "p2.title": "Softwareingenieur für autonomes Fahren",
   "p2.dates": "Seit November 2025",
